@@ -43,4 +43,4 @@ You can also share you issues or suggestion with us so that we can provide the b
 
 Call us now! If you are keen to deal with us, you can simply contact us through our mentioned contact number: **+91–9760503242** or ping an email us at:  **sandeep.raghav@irvinepolymer.com**. We will be glad to serve our best thermocol products and services.
 
-For further more information, please visit our official site: **www.irvineplymer.com** 
+For further more information, please visit our official site: **www.irvinepolymer.com** 
